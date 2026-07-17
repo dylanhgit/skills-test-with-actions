@@ -58,13 +58,25 @@ def test_get_nth_fibonacci_one():
     assert result == 1
 
 
-# def test_get_nth_fibonacci_ten():
-#     """Test with n=10."""
-#     # Arrange
-#     n = 10
+def test_get_nth_fibonacci_ten():
+    """Test with n=10."""
+    n = 10
 
-#     # Act
-#     result = get_nth_fibonacci(n)
+    result = get_nth_fibonacci(n)
 
-#     # Assert
-#     assert result == 89
+    assert result == 55
+
+
+def test_get_nth_fibonacci_negative():
+    """Test with a negative number."""
+    with pytest.raises(ValueError):
+        get_nth_fibonacci(-1)
+
+
+def test_get_nth_fibonacci_two():
+    """Test with n=2."""
+    n = 2
+
+    result = get_nth_fibonacci(n)
+
+    assert result == 1
