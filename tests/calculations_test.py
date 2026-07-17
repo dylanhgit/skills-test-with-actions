@@ -69,11 +69,8 @@ def test_get_nth_fibonacci_ten():
 
 def test_get_nth_fibonacci_negative():
     """Test with a negative number."""
-    n = -1
-
-    result = get_nth_fibonacci(n)
-
-    assert result is None
+    with pytest.raises(ValueError):
+        get_nth_fibonacci(-1)
 
 
 def test_get_nth_fibonacci_two():
