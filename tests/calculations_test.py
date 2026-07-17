@@ -65,3 +65,21 @@ def test_get_nth_fibonacci_ten():
     result = get_nth_fibonacci(n)
 
     assert result == 55
+
+
+def test_get_nth_fibonacci_negative():
+    """Test with a negative number."""
+    n = -1
+
+    result = get_nth_fibonacci(n)
+
+    assert result is None
+
+
+def test_get_nth_fibonacci_two():
+    """Test with n=2."""
+    n = 2
+
+    result = get_nth_fibonacci(n)
+
+    assert result == 1
